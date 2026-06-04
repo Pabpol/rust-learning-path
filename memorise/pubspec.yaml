@@ -1,0 +1,38 @@
+name: memorise
+description: "La alarma que te obliga a repasar tus compromisos del día antes de apagarse."
+publish_to: 'none'
+
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Estado
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.3.5
+
+  # Base de datos local
+  drift: ^2.23.1
+  sqlite3_flutter_libs: ^0.5.28
+  path_provider: ^2.1.5
+  path: ^1.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  # Generación de código
+  riverpod_generator: ^2.6.5
+  drift_dev: ^2.23.1
+  build_runner: ^2.4.15
+
+flutter:
+  uses-material-design: true
